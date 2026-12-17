@@ -60,59 +60,6 @@ class SliverTabsBottomPadding extends StatelessWidget {
                       .launchUrl(AppConstants.githubUrl),
                 ),
 
-                /// BMC
-                4.hBox,
-                RoundedContainer(
-                  height: 30,
-                  width: 30,
-                  circularRadius: 30,
-                  padding: const EdgeInsets.all(6),
-                  child: SvgPicture.asset(
-                    "assets/vectors/bmc.svg",
-                    colorFilter: ColorFilter.mode(
-                      Theme.of(context).colorScheme.primary,
-                      BlendMode.srcIn,
-                    ),
-                  ),
-                  onPressed: () => MethodChannelService.instance
-                      .launchUrl(AppConstants.bmcUrl),
-                ),
-
-                /// Instagram
-                4.hBox,
-                RoundedContainer(
-                  height: 30,
-                  width: 30,
-                  circularRadius: 30,
-                  padding: const EdgeInsets.all(6),
-                  child: SvgPicture.asset(
-                    "assets/vectors/instagram.svg",
-                    colorFilter: ColorFilter.mode(
-                      Theme.of(context).colorScheme.primary,
-                      BlendMode.srcIn,
-                    ),
-                  ),
-                  onPressed: () => MethodChannelService.instance
-                      .launchUrl(AppConstants.instagramUrl),
-                ),
-
-                /// Telegram
-                4.hBox,
-                RoundedContainer(
-                  height: 30,
-                  width: 30,
-                  circularRadius: 30,
-                  padding: const EdgeInsets.all(6),
-                  child: SvgPicture.asset(
-                    "assets/vectors/telegram.svg",
-                    colorFilter: ColorFilter.mode(
-                      Theme.of(context).colorScheme.primary,
-                      BlendMode.srcIn,
-                    ),
-                  ),
-                  onPressed: () => MethodChannelService.instance
-                      .launchUrl(AppConstants.telegramUrl),
-                ),
               ],
             ),
           ],
